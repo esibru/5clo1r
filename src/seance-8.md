@@ -159,9 +159,9 @@ De manière déclarative, créez deux _Deployment_ permettant d'exposer la varia
 |**Exigences**
 |:--
 | Le premier _Deployment_ doit avoir une couleur de fond **green** et le block **secrets** masqué.
-| Le second _Deployment_ doit avoir ue couleur de fond **red** et le block **configmap** masqué.
+| Le second _Deployment_ doit avoir une couleur de fond **red** et le block **configmap** masqué.
 
-L'accès à la page web de l'application Flask doit être géré via un _Ingress_ ayant un subpath spécifique à chaque déploiement.
+L'accès à la page web de l'application Flask doit être géré via un _HTTPRoute_ ayant un subpath spécifique à chaque déploiement.
 
 
 :::warning Questions
